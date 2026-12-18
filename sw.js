@@ -1,18 +1,19 @@
 // Network first, cache as the fallback, so a deploy is visible on the next load and the
 // installed app still opens offline. Bump VERSION when the shell list changes, including
 // the ?v= asset stamp it mirrors from index.html.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const CACHE = `ixion-${VERSION}`;
 const SHELL = [
   '/',
   '/index.html',
-  '/css/index.css?v=5',
-  '/js/early.js?v=5',
-  '/js/index.js?v=5',
+  '/css/index.css?v=6',
+  '/js/early.js?v=6',
+  '/js/index.js?v=6',
   '/images/illixion.jpg',
   '/images/apps/convolution.png',
   '/images/apps/longwave.png',
   '/images/apps/worldcast.png',
+  '/images/vscode-vibrancy.jpg',
   '/pgp.txt',
 ];
 

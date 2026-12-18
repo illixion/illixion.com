@@ -5,8 +5,8 @@ document.documentElement.classList.add('js');
 
 // ---------------------------------------------------------------- tabs
 
-const TABS = ['home', 'apps', 'projects', 'arts', 'keys'];
-const TITLES = { home: 'Ixion', apps: 'Apps', projects: 'Projects', arts: 'Art', keys: 'Keys' };
+const TABS = ['home', 'apps', 'projects', 'vscode', 'arts', 'keys'];
+const TITLES = { home: 'Ixion', apps: 'Apps', projects: 'Projects', vscode: 'VS Code', arts: 'Art', keys: 'Keys' };
 
 const bar = document.querySelector('.tabbar');
 const indicator = document.createElement('span');
